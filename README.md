@@ -3,7 +3,7 @@
 Look up official FDA medication labels and check whether a drug has been recalled, using live data from the openFDA API.
 
 - **Live site:** https://www.teddyntawe.tech
-- **Demo video:** https://www.youtube.com/watch?v=_j_SBkCJtVs
+- **Demo video:** [https://www.youtube.com/watch?v=_j_SBkCJtVs](https://www.youtube.com/watch?v=1hWpvCFlLJc)
 
 ## Why
 
